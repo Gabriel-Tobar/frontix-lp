@@ -40,15 +40,6 @@ const CONFIG = {
 | `video` | O play abre o seu vídeo | O play roda a animação de 20 segundos |
 | `checkout` | O botão do plano abre o pagamento | O botão abre o WhatsApp com o nome do plano na mensagem. Sem WhatsApp, leva ao rodapé |
 
-### ✅ Checklist de publicação
-
-- [ ] Preencher o `CONFIG`
-- [ ] Trocar os preços de exemplo ($19, $39 e $79) pelos reais
-- [ ] Conferir os itens de cada plano
-- [ ] Confirmar as promessas do texto: reembolso em 7 dias, estoque sincronizado, IA e rastreio
-- [ ] Confirmar o direito de uso da logo e do nome
-- [ ] Testar todos os botões em um celular de verdade
-
 ---
 
 ## 🧭 Seções
