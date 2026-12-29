@@ -1,3 +1,5 @@
+[![Vídeo da landing page da Frontix](assets/frontix-motion.gif)](assets/frontix-motion.mp4)
+
 # 🟧 Frontix: landing page
 
 > **O fornecedor por trás da sua loja.**
