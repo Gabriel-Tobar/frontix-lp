@@ -1,4 +1,4 @@
-[![Vídeo da landing page da Frontix](assets/frontix-motion.gif)](assets/frontix-motion.mp4)
+[![Vídeo da landing page da Frontix](assets/frontix-motion.gif)](https://frontix-lp.vercel.app/assets/frontix-motion.mp4)
 
 # 🟧 Frontix: landing page
 
